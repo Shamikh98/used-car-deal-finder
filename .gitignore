@@ -1,0 +1,6 @@
+vehicles.csv
+*.zip
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
